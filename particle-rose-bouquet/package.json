@@ -4,9 +4,9 @@
   "scripts": {
     "start": "npm install && vite --open",
     "dev": "vite",
-    "build": "npx vite build",
-    "build:single": "npx vite build --mode single --outDir dist-single",
-    "preview": "npx vite preview"
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "build:single": "node ./node_modules/vite/bin/vite.js build --mode single --outDir dist-single",
+    "preview": "node ./node_modules/vite/bin/vite.js preview"
   },
   "license": "ISC",
   "dependencies": {
